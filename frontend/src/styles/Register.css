@@ -1,0 +1,7 @@
+body{
+    background-color: hsla(53, 31%, 84%, 0.598);
+    display: flex;
+    
+    justify-content: center;
+    height: 100vh;
+}

@@ -1,0 +1,70 @@
+
+*{
+    margin: 0;
+}
+.loginform{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    background: linear-gradient(rgb(76, 79, 77), rgb(49, 49, 70));
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 200px;
+    padding: 25px;
+    border-radius: 40px;
+    transform: translate(-50%,-50%);
+}
+input{
+    
+    margin-right: 30px;
+    height: 30px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+    transition: 0.3s;
+    
+}
+label{
+position: absolute;
+    top: 50%;
+    left: 10px;
+    transform: translateY(-50%);
+    color: #999;
+    font-size: 16px;
+    pointer-events: none;
+    transition: 0.3s;
+    background: white;
+    padding: 0 5px;
+}
+.div1 input:focus+label,
+.div2 input:focus+label,
+.div1 input:valid+label,
+.div2 input:valid+label {
+    top: 0;
+    transform: translateY(-100%);
+    font-size: 16px;
+    left: 0;
+    color: #283038;
+    border-radius: 4px;
+}
+
+.div1{
+    
+    
+    position: relative;
+    margin: 20px 0;
+    width: 300px;
+   
+}
+.div2{
+    position: relative;
+    margin: 20px 0;
+    width: 300px;
+}
+.bt{
+    width: 40%;
+    align-self: center;
+}

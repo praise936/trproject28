@@ -1,0 +1,146 @@
+/* General page styling */
+body {
+    margin: 0;
+    background-color: #e5ddd5;
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+/* Welcome header */
+.welcome {
+    text-align: center;
+    background-color: #075e54;
+    color: white;
+    padding: 15px;
+    margin: 0;
+    font-size: 20px;
+    letter-spacing: 1px;
+    position: relative;
+    
+    
+}
+.welcome button{
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    
+    border-radius: 20px;
+    outline: none;
+    border: none;
+    font-size: px;
+    text-align: center;
+    margin: 10px;
+    cursor: pointer;
+    color: rgb(18, 19, 19);
+    padding: 4px 10px;
+    font-weight: 700;
+    
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+/* Chat container */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px 10px 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Individual message bubble */
+.post {
+    max-width: 70%;
+    padding: 10px 14px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.15);
+    align-self: flex-start;
+    position: relative;
+}
+
+/* Message text */
+.content {
+    margin: 0;
+    font-size: 15px;
+    color: #231f1f;
+    word-wrap: break-word;
+}
+
+/* Author name */
+.author {
+    margin-top: 6px;
+    font-size: 12px;
+    color: #777;
+    text-align: right;
+}
+
+/* Alternate messages alignment (like group chat) */
+.post--own{
+    align-self: flex-end;
+    background-color: #dcf8c6;
+}
+.post--other{
+    align-self: flex-start;
+    background-color: #fafbfa;
+
+}
+
+/* Post form fixed at bottom */
+.form {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #f0f0f0;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    border-top: 1px solid #ccc;
+}
+
+/* Textarea input */
+.form textarea {
+    flex: 1;
+    resize: none;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    padding: 10px 15px;
+    font-size: 14px;
+    outline: none;
+    height: 40px;
+}
+
+/* Post button */
+.postbtn {
+    background-color: #075e54;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.postbtn:hover {
+    background-color: #0b806f;
+}
+
+.postbtn:disabled {
+    background-color: #9bc8c1;
+    cursor: not-allowed;
+}
+
+/* Error message */
+p {
+    text-align: center;
+    color: red;
+    margin-top: 10px;
+}
+
+/* Footer spacing */
+footer {
+    height: 80px;
+}
